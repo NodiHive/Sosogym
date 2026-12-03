@@ -335,7 +335,7 @@ pickDay(today);
 const states=["Want to learn","Practicing","Got it!"];
 const defaultSkills={"Splits":2,"Cartwheel":2,"One-handed cartwheel":2,"Round-off":2,"Cartwheel into splits":2,
  "Round-off into splits":2,"Cartwheel on the beam":2,"Forward & backward bar rotations":2,"My one-handed round-off":2,
- "Backbend":1,"Back walkover":1,"Front handspring":1,"Back handspring":1,
+ "Backbend":1,"Back walkover":1,"Front handspring":1,"Back handspring":1,"Split jump":1,
  "Front walkover":0,"Front giant on bars":0,"Backflip":0};
 let skills=Object.assign({},defaultSkills,store.get('skills',{}));
 function drawSkills(){const order=Object.keys(skills).sort((a,b)=>skills[a]-skills[b]);
